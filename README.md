@@ -23,6 +23,7 @@ Bu proje, geleneksel oyun kontrollerini (klavye/fare) bir kenara bırakıp, **Ya
 
 ---
 🎮 Nasıl Oynanır?
+
 Kamera Yerleşimi: Kameradan yaklaşık 1.5 metre uzakta, yüzünüz net görünecek şekilde durun.
 
 Kontrol: Kafanızı yukarı kaldırdığınızda kuş yükselir, aşağı indirdiğinizde alçalır.
